@@ -16,7 +16,14 @@
         </Grid.RowDefinitions>
 
         <Border Grid.Row="0" BorderBrush="CadetBlue" BorderThickness="1" Padding="10">
-            <ListBox x:Name="lb_Boardgames" />
+            <DataGrid x:Name="dgGames" Height="230" AutoGenerateColumns="False"
+                  IsReadOnly="True" Margin="0,0,0,10">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Név" Binding="{Binding Name}" Width="*"/>
+                    <DataGridTextColumn Header="Kategória" Binding="{Binding Category}" Width="*"/>
+                    <DataGridTextColumn Header="Játékosok száma" Binding="{Binding Players}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
         </Border>
         <StackPanel Grid.Row="1">
             <Label Content="Társasjáték neve:"/>
@@ -30,6 +37,6 @@
             <Label Content="Játékosok száma:"/>
             <TextBox x:Name="tb_BoardgamePlayers" Margin="6,1,12,1"/>
         </StackPanel>
-        <Button Grid.Row="4" Content="Felvétel" Click="btn_AddBoardgame_Click" Margin="10" Padding="2"/>
+        <Button Grid.Row="4" Content="Felvétel" Click="Felvetel_Click" Margin="10" Padding="2"/>
     </Grid>
 </Window>

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BoardGameDesk_PLD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f8cca69e7322bb579fda977e18a5521d2bd4f237")]
 [assembly: System.Reflection.AssemblyProductAttribute("BoardGameDesk_PLD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BoardGameDesk_PLD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

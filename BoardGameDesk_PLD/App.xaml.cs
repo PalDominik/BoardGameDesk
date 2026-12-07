@@ -1,14 +1,26 @@
-﻿using System.Configuration;
-using System.Data;
+using BoardGameDesk_PLD;
+using System.Runtime.InteropServices;
 using System.Windows;
 
-namespace BoardGameDesk_PLD
+namespace BoardGameDesktop
 {
-    /// <summary>
-    /// Interaction logic for App.xaml
-    /// </summary>
     public partial class App : Application
     {
-    }
+        [DllImport("kernel32.dll")]
+        private static extern bool AllocConsole();
 
+        private void App_Startup(object sender, StartupEventArgs e)
+        {
+            if (e.Args.Contains("--stat"))
+            {
+                AllocConsole();          // konzolablak nyitása
+                Statisztika.Futtat();
+                Shutdown();
+            }
+            else
+            {
+                new MainWindow().Show();
+            }
+        }
+    }
 }

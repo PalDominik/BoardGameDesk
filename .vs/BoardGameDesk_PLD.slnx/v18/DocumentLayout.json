@@ -3,20 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\adatbazis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\adatbazis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\statisztika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\statisztika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\boardgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{148D57A4-BEAA-4EA3-9F62-2257D24EFF17}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\boardgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|c:\\users\\p\u00E1ldominik\\source\\repos\\boardgamedesk_pld\\boardgamedesk_pld\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2407B0B0-FBC1-8FBB-C465-09C880EA1FDF}|BoardGameDesk_PLD\\BoardGameDesk_PLD.csproj|solutionrelative:boardgamedesk_pld\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,33 +34,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Adatbazis.cs",
-              "DocumentMoniker": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\Adatbazis.cs",
-              "RelativeDocumentMoniker": "BoardGameDesk_PLD\\Adatbazis.cs",
-              "ToolTip": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\Adatbazis.cs",
-              "RelativeToolTip": "BoardGameDesk_PLD\\Adatbazis.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAARAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Statisztika.cs",
+              "DocumentMoniker": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\Statisztika.cs",
+              "RelativeDocumentMoniker": "BoardGameDesk_PLD\\Statisztika.cs",
+              "ToolTip": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\Statisztika.cs",
+              "RelativeToolTip": "BoardGameDesk_PLD\\Statisztika.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBwAAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T08:21:48.567Z",
+              "WhenOpened": "2026-12-07T10:07:08.557Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "BoardGame.cs",
-              "DocumentMoniker": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\BoardGame.cs",
-              "RelativeDocumentMoniker": "BoardGameDesk_PLD\\BoardGame.cs",
-              "ToolTip": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\BoardGame.cs",
-              "RelativeToolTip": "BoardGameDesk_PLD\\BoardGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\App.xaml.cs",
+              "RelativeDocumentMoniker": "BoardGameDesk_PLD\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\App.xaml.cs",
+              "RelativeToolTip": "BoardGameDesk_PLD\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-07T07:57:50.169Z",
+              "WhenOpened": "2026-12-07T10:16:10.428Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\MainWindow.xaml",
               "RelativeDocumentMoniker": "BoardGameDesk_PLD\\MainWindow.xaml",
@@ -72,13 +72,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "BoardGameDesk_PLD\\MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\P\u00E1lDominik\\source\\repos\\BoardGameDesk_PLD\\BoardGameDesk_PLD\\MainWindow.xaml.cs",
               "RelativeToolTip": "BoardGameDesk_PLD\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAA1AAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwCAAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T07:28:09.002Z",
               "EditorCaption": ""
